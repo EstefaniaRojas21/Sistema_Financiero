@@ -1,0 +1,247 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========================= */
+/* VARIABLES */
+/* ========================= */
+:root {
+    --primary: #0B1C2D;
+    --secondary: #132F4C;
+    --accent: #1F8A70;
+    --danger: #C0392B;
+    --bg-light: #F4F6F8;
+    --white: #FFFFFF;
+    --gray: #6B7280;
+    --shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    min-height: 100vh;
+    color: var(--primary);
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+.navbar {
+    background-color: var(--primary);
+    color: white;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.navbar h1 {
+    font-size: 18px;
+}
+
+.navbar button {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navbar button:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* ========================= */
+/* CONTENEDOR GENERAL */
+/* ========================= */
+.app {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+.card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    margin-bottom: 25px;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* ========================= */
+/* SALDO HEADER */
+/* ========================= */
+.header {
+    text-align: center;
+}
+
+.header h2 {
+    font-size: 16px;
+    color: var(--gray);
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-top: 8px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* ========================= */
+/* INPUTS */
+/* ========================= */
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #E5E7EB;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--secondary);
+    outline: none;
+}
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--secondary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #1F4068;
+}
+
+.btn-success {
+    background-color: var(--accent);
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #166B56;
+}
+
+.btn-danger {
+    background-color: var(--danger);
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #96281B;
+}
+
+/* ========================= */
+/* HISTORIAL */
+/* ========================= */
+.historial ul {
+    list-style: none;
+}
+
+.historial li {
+    background: #F9FAFB;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-size: 14px;
+    border-left: 4px solid var(--secondary);
+}
+
+/* ========================= */
+/* ESTADÍSTICAS */
+/* ========================= */
+.estadisticas {
+    background: #F9FAFB;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 14px;
+    color: var(--primary);
+}
+
+.estadisticas p {
+    margin-bottom: 6px;
+}
+
+/* ========================= */
+/* LOGIN / REGISTRO */
+/* ========================= */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-card {
+    width: 400px;
+}
+
+/* ========================= */
+/* SCROLL SUAVE */
+/* ========================= */
+.historial {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.historial::-webkit-scrollbar {
+    width: 6px;
+}
+
+.historial::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 10px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+@media (max-width: 768px) {
+    .app {
+        margin: 20px;
+    }
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .auth-card {
+        width: 90%;
+    }
+}
